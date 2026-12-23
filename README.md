@@ -47,12 +47,10 @@ The comments are mostly in Swedish, the code is in English.
 
 ## Also built
 
-| | |
-|---|---|
-| **[Kundnytt](https://www.kundnytt.se)** | Emails salespeople each morning when one of their accounts appears in Swedish news, local press or job ads |
-| **[ReceptAPI](https://receptapi.se)** | Swedish recipes as structured data, through a REST API and a public recipe site |
-| **[Freerider watcher](https://github.com/oskarostlind/freerider-bevakning)** | Watches for one-way rental car trips and emails when one matches |
-| **Client sites** | [JJ Bygg](https://www.jjbyggboden.se), a construction company, and [Timringskurs](https://timringskurs.nu), log-building courses |
+- **[Kundnytt](https://www.kundnytt.se)**: emails salespeople each morning when one of their accounts appears in Swedish news, local press or job ads
+- **[ReceptAPI](https://receptapi.se)**: Swedish recipes as structured data, through a REST API and a public recipe site
+- **[Freerider watcher](https://github.com/oskarostlind/freerider-bevakning)**: watches for one-way rental car trips and emails when one matches
+- **Client sites**: [JJ Bygg](https://www.jjbyggboden.se), a construction company, and [Timringskurs](https://timringskurs.nu), log-building courses
 
 ## How I work
 

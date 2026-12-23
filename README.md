@@ -1,70 +1,59 @@
-<!-- Profile README for github.com/oskarostlind -->
-<!-- Tips: håll texten uppdaterad 1–2 ggr per kvartal -->
+<img src="assets/hero.webp" width="100%" alt="Oskar Östlind. I design, build and run products, from the database to the App Store. Screens from Healthagent, NextWatch and AvyraCards.">
 
-<h1 align="center">Hej, jag är Oskar 👋</h1>
-<p align="center">
-  Programmer & builder — web/appar, data & produkt. Bas i Luleå 🇸🇪
-</p>
+I'm a full-stack developer in Luleå, Sweden. I work mostly in TypeScript, with Next.js and Postgres on the web and Swift or Capacitor on mobile. The four products in the grid are live, and I build them end to end: interface, backend, payments and app store releases.
 
-<p align="center">
-  <em>Jag bygger användbara grejer: Flask/Next.js-appar, NFC-kort/digitala visitkort, dashboards, och experiment som faktiskt lanseras.</em>
-</p>
+**[Portfolio](https://oskarostlind.se/en)** · **[LinkedIn](https://www.linkedin.com/in/oskar-%C3%B6stlind-8a5b59234/)** · **[info@oskarostlind.se](mailto:info@oskarostlind.se)**
 
----
+## Live products
 
-### 🚀 Just nu
-- Förfinar en **digital NFC-visitkortsplattform** (profil/länk-sidor, premium, m.m.).
-- Hackar på en **filmrekommendationsapp** (Next.js + Postgres + TMDB API).
-- Bygger små verktyg och dashboards som hjälper team fatta beslut snabbare.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.nextwatch.se"><img src="assets/nextwatch.webp" width="100%" alt="NextWatch: swiping through films on iPhone"></a>
+<p>Swipe on films and series, alone or as a group, and get a match everyone can stream on the services they already pay for.</p>
+<p><sub>Next.js 15, React 19, Prisma, Capacitor, Stripe, Apple and Google in-app purchases</sub></p>
+<p><a href="https://apps.apple.com/se/app/id6778179190">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.nextwatch.app">Google Play</a> · <a href="https://github.com/oskarostlind/nextwatch">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://apps.apple.com/se/app/id6828576345"><img src="assets/healthagent.webp" width="100%" alt="Healthagent: sync status for Apple Health data on iPhone"></a>
+<p>Connects Apple Health to Claude and ChatGPT, so you can ask questions about your own sleep, training and heart rate.</p>
+<p><sub>SwiftUI, HealthKit, Next.js 16, Postgres, MCP server, OAuth with PKCE, Sign in with Apple</sub></p>
+<p><a href="https://apps.apple.com/se/app/id6828576345">App Store</a> · Private repo</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sitecms.se/en"><img src="assets/sitecms.webp" width="100%" alt="sitecms: the English landing page"></a>
+<p>A multi-tenant headless CMS. Developers connect a site with one command, and their customers edit the content themselves.</p>
+<p><sub>Next.js 15, Drizzle, Neon Postgres, QStash, Stripe, five npm packages</sub></p>
+<p><a href="https://sitecms.se/en">Website</a> · <a href="https://www.npmjs.com/package/sitecms-next">npm</a> · <a href="https://github.com/oskarostlind/sitecms">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://avyracards.se"><img src="assets/avyracards.webp" width="100%" alt="AvyraCards: a public profile and its statistics on iPhone"></a>
+<p>Digital business cards tied to a physical NFC card. I'm a co-founder. First built in Flask, then rewritten in Next.js with an iOS app.</p>
+<p><sub>Next.js 14, Prisma, NextAuth, Stripe, Apple Wallet passes, Firebase push, Capacitor</sub></p>
+<p><a href="https://apps.apple.com/se/app/id6760271330">App Store</a> · <a href="https://avyracards.se">Website</a> · <a href="https://github.com/oskarostlind/Avyracards">Code</a></p>
+</td>
+</tr>
+</table>
 
-> Psst: Kika på mina **pinnade repos** här nedan för demos, screenshots och kod.
+## Code worth opening
 
----
+The comments are mostly in Swedish, the code is in English.
 
-### 🧰 Teknik jag trivs med
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" />
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=fff" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-393?logo=nodedotjs&logoColor=fff" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=fff" />
-  <img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=fff" />
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=fff" />
-  <img alt="Render" src="https://img.shields.io/badge/Render-00979D?logo=render&logoColor=fff" />
-</p>
+- **[A recommendation engine](https://github.com/oskarostlind/nextwatch/blob/HEAD/lib/unifiedRecs.ts)** that scores titles against a [taste model](https://github.com/oskarostlind/nextwatch/blob/HEAD/lib/tasteModel.ts) built from swipes and ratings, then diversifies the deck with MMR so it doesn't show ten similar films in a row.
+- **[A permission matrix](https://github.com/oskarostlind/sitecms/blob/HEAD/lib/permissions/matrix.ts)** listing every server action in the CMS. [One test](https://github.com/oskarostlind/sitecms/blob/HEAD/scripts/permissions-test.ts) fails if an action is missing from it, and [another](https://github.com/oskarostlind/sitecms/blob/HEAD/scripts/permissions-db-test.ts) calls each write action as every role against a real Postgres.
+- **[Scheduled publishing without polling](https://github.com/oskarostlind/sitecms/blob/HEAD/lib/qstash.ts).** A cron job every five minutes kept the serverless database awake around the clock, so each scheduled post now books its own wake-up call.
 
----
+## Also built
 
-### 📌 Highlights
-- **Produkt → användare**: försöker alltid få ut en fungerande version tidigt.
-- **UX med disciplin**: konsekvent UI, performance, bra README och deployment-flöden.
-- **Data & spårbarhet**: dashboards, event-loggning och tydliga mätetal.
+| | |
+|---|---|
+| **[Kundnytt](https://www.kundnytt.se)** | Emails salespeople each morning when one of their accounts appears in Swedish news, local press or job ads |
+| **[ReceptAPI](https://receptapi.se)** | Swedish recipes as structured data, through a REST API and a public recipe site |
+| **[Freerider watcher](https://github.com/oskarostlind/freerider-bevakning)** | Watches for one-way rental car trips and emails when one matches |
+| **Client sites** | [JJ Bygg](https://www.jjbyggboden.se), a construction company, and [Timringskurs](https://timringskurs.nu), log-building courses |
 
----
+## How I work
 
-### 📊 Lite GitHub-stats (auto-genererat)
-<p>
-  <img alt="Oskars GitHub stats" src="https://github-readme-stats.vercel.app/api?username=oskarostlind&show_icons=true&hide_border=true" />
-</p>
-<p>
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oskarostlind&layout=compact&hide_border=true" />
-</p>
-<p>
-  <img alt="Streak" src="https://streak-stats.demolab.com?user=oskarostlind&hide_border=true" />
-</p>
-
----
-
-### 🧭 Hur jag jobbar
-- Shippar ofta i **små iterationer** (feature-flagg, kanarier, rollback-plan).
-- **Automatiserar** så mycket som möjligt (skript, CI/CD, env-filer).
-- Skriver **README först**: mål, setup, kör-instruktioner, screenshots och “what good looks like”.
-
----
-
-### 🤝 Kontakt
-Vill du bolla något? Öppen för samarbeten, konsultuppdrag och kul sidoprojekt.
+I ship early and keep improving what people actually use. I build with Claude Code every day, which is visible in my commit history. The architecture, the trade-offs and what goes to production are my responsibility.

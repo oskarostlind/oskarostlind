@@ -18,7 +18,7 @@ I'm a full-stack developer in Luleå, Sweden. I work mostly in TypeScript, with 
 <a href="https://apps.apple.com/se/app/id6828576345"><img src="assets/healthagent.webp" width="100%" alt="Healthagent: sync status for Apple Health data on iPhone"></a>
 <p>Connects Apple Health to Claude and ChatGPT, so you can ask questions about your own sleep, training and heart rate.</p>
 <p><sub>SwiftUI, HealthKit, Next.js 16, Postgres, MCP server, OAuth with PKCE, Sign in with Apple</sub></p>
-<p><a href="https://apps.apple.com/se/app/id6828576345">App Store</a> · Private repo</p>
+<p><a href="https://apps.apple.com/se/app/id6828576345">App Store</a> · <a href="https://github.com/oskarostlind/healthagent">Code</a></p>
 </td>
 </tr>
 <tr>
@@ -48,7 +48,7 @@ The comments are mostly in Swedish, the code is in English.
 ## Also built
 
 - **[Kundnytt](https://www.kundnytt.se)**: emails salespeople each morning when one of their accounts appears in Swedish news, local press or job ads
-- **[ReceptAPI](https://receptapi.se)**: Swedish recipes as structured data, through a REST API and a public recipe site
+- **[ReceptAPI](https://receptapi.se)**: Swedish recipes as structured data, through a REST API and a public recipe site ([code](https://github.com/oskarostlind/receptapi-public))
 - **[Freerider watcher](https://github.com/oskarostlind/freerider-bevakning)**: watches for one-way rental car trips and emails when one matches
 - **Client sites**: [JJ Bygg](https://www.jjbyggboden.se), a construction company, and [Timringskurs](https://timringskurs.nu), log-building courses
 
